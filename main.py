@@ -62,7 +62,7 @@ def update_appointment(appointments: list[Appointment], number: int, date: str, 
 @route
 def index(state: State) -> Page:
     """home page"""
-    return Page(state, ["Welcome to Oleo Gentlemen's Salon", state.message, Button("Book Appointment", book_appointment), Button("Manage Appointment", manage)])
+    return Page(state, ["Oleo Gentlemen's Salon", state.message, Button("Book Appointment", book_appointment), Button("Manage Appointment", manage)])
 
 
 @route
